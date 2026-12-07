@@ -1,4 +1,10 @@
-# Version 0.1.4 validation
+# Release validation
+
+## Version 1.0.0
+
+The 25 unit tests and project checks passed for the 1.0.0 package. The extension's functional code is the same as the tested 0.1.4 release. The package updates version labels and the bundled website pages. The owner previously confirmed normal use in Chrome on 0.1.4. The browser integration results below and the listing screenshots are from that build.
+
+## Version 0.1.4
 
 Date: October 21, 2026.
 
@@ -20,6 +26,6 @@ The three Store screenshots are 1280 × 800 PNG files. The small promotional til
 
 The dependency-free project check validates syntax, local HTML and Markdown links, visible versions, image dimensions and secret patterns. The ZIP is built from an explicit runtime-file list; screenshots, Store copy, tests, development files and personal browser data are excluded. A SHA-256 checksum accompanies the ZIP.
 
-## Remaining gate
+## Live test scope
 
-Live Gemini access, current account/model eligibility, actual translation quality and behavior in the owner's usual Chrome profile still require the short manual test in [SUBMISSION.md](SUBMISSION.md). Mocked checks do not establish live latency, quota availability or Store approval. Store submission remains pending the owner's final testing and approval.
+Mocked checks do not establish live latency, quota availability or Store approval. The owner confirmed normal use in Chrome on 0.1.4. The individual live scenarios were not recorded. Follow the [Dashboard steps](SUBMISSION.md#dashboard-steps) to submit 1.0.0 for review.

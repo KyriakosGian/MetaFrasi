@@ -1,13 +1,13 @@
 # Chrome Web Store submission kit
 
-Prepared for version 0.1.4 on October 21, 2026. Not submitted. The final live test and the owner's submission approval remain required.
+Prepared for version 1.0.0. Chrome Web Store submission is pending. The owner confirmed normal use in Chrome on version 0.1.4.
 
 ## Upload files
 
 | Field | File |
 | --- | --- |
-| Extension package | `dist/metafrasi-0.1.4.zip` |
-| Package checksum | `dist/metafrasi-0.1.4.zip.sha256` |
+| Extension package | `dist/metafrasi-1.0.0.zip` |
+| Package checksum | `dist/metafrasi-1.0.0.zip.sha256` |
 | Store icon | `icons/icon128.png`, 128 × 128 PNG with transparent padding |
 | Screenshot 1 | `store-assets/screenshots/translation.png`, 1280 × 800 |
 | Screenshot 2 | `store-assets/screenshots/summary.png`, 1280 × 800 |
@@ -64,16 +64,15 @@ Data is used only to provide the described translation function. It is not sold,
 
 If the Store reviewer requires a test credential, the owner must arrange a restricted reviewer key through the dashboard's private review instructions. Never put a real key in this repository or the public listing.
 
-## Final live-user gate
+## Dashboard steps
 
-- [ ] Reload version 0.1.4 in Chrome and refresh existing webpages.
-- [ ] Confirm the saved-key indicator, close and reopen Settings, then run Check saved key.
-- [ ] With an eligible project, translate a passage into Greek and another target language. Review language quality, bullets and a translated summary.
-- [ ] Try a replacement key, a rejected key and key removal. Confirm the prior key survives a rejected replacement.
-- [ ] Confirm operation beside the user's installed TypePilot on normal pages and writing fields.
-- [ ] Check the result window at the user's usual display scaling.
-- [ ] Confirm current model availability and account eligibility. No quota-exhausting test is necessary; quota failures have mocked coverage.
-- [ ] Owner confirms testing is complete and authorizes Store submission.
+1. Sign in to the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) with the publisher account. Open the existing MetaFrasi draft if there is one. Otherwise, choose **Add new item**.
+2. Upload the 1.0.0 ZIP and confirm the version in **Package**.
+3. In **Store Listing**, paste the English description from [STORE-LISTING.md](STORE-LISTING.md), add the screenshots and promotional image, and set the website and support links.
+4. In **Privacy**, use the purpose, permission justifications, remote-code declaration and data disclosures above. Add the public privacy policy URL.
+5. In **Distribution**, choose **Free**, **Public** and the intended regions. Review Gemini availability and any regional Paid Services requirements.
+6. In **Test instructions**, add the reviewer steps above. Use the private fields if a reviewer credential is needed.
+7. Save the draft, review the listing and select **Submit for Review**. To publish manually after approval, turn off automatic publishing in the submission dialog.
 
 ## Verification and rebuilding
 
@@ -83,7 +82,7 @@ Automated results and remaining limitations are recorded in [VALIDATION.md](VALI
 
 ## Official requirements reviewed
 
-- [Store image requirements](https://developer.chrome.com/docs/webstore/images): required icon, promotional tile and screenshots.
+- [Store image requirements](https://developer.chrome.com/docs/webstore/images): required icon and screenshot, plus optional promotional artwork.
 - [Privacy fields](https://developer.chrome.com/docs/webstore/cws-dashboard-privacy): single purpose, permission reasons, remote-code declaration and data use.
 - [User-data requirements](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq): disclose even locally handled data.
 - [Disclosure requirements](https://developer.chrome.com/docs/webstore/program-policies/disclosure-requirements).

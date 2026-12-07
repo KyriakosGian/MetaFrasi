@@ -1,4 +1,4 @@
-export const VERSION = '0.1.4';
+export const VERSION = '1.0.0';
 export const MAX_TEXT_LENGTH = 12000;
 export const MAX_INSTRUCTIONS_LENGTH = 4000;
 export const DEFAULT_INSTRUCTIONS = 'You are MetaFrasi, an accurate translation assistant. Use natural, clear wording. Preserve the original meaning, qualifications, names, brands, URLs, numbers and paragraph structure. Preserve bullet points, numbering, nested indentation and line breaks. Keep each source list item separate and in the same order when translating. Do not add explanations or facts.';

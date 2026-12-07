@@ -1,6 +1,6 @@
 # Chrome Web Store draft
 
-Status: prepared for version 0.1.4. Not submitted. Final live-user testing is required.
+Status: prepared for version 1.0.0. Chrome Web Store submission is pending.
 
 ## Name
 
@@ -44,6 +44,6 @@ Requests go directly from the extension to Google. There is no MetaFrasi backend
 
 SCOPE
 
-Version 0.1 translates selected text on supported HTTP and HTTPS webpages. It does not translate full pages, images, videos or PDF documents. Chrome-protected pages are not accessible. AI translations and summaries should be reviewed for accuracy.
+MetaFrasi translates selected text on supported HTTP and HTTPS webpages. It does not translate full pages, images, videos or PDF documents. Chrome-protected pages are not accessible. AI translations and summaries should be reviewed for accuracy.
 
 Open-source under the MIT License. Created by KyriakosGian.

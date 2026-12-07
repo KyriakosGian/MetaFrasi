@@ -2,7 +2,7 @@
 
 Translate the passage you are reading, or get a translated summary. A small, free and open-source Chrome extension using your own Google Gemini API key, with support for [Google's free tier](https://ai.google.dev/gemini-api/docs/pricing) where available.
 
-Version **0.1.4**, testing release. English interface. Manifest V3. No runtime dependencies, developer-operated backend or analytics.
+Version **1.0.0**, first stable release. English interface. Manifest V3. No runtime dependencies, developer-operated backend or analytics.
 
 [Website](https://kyriakosgian.github.io/MetaFrasi/) · [Releases](https://github.com/KyriakosGian/MetaFrasi/releases) · [Privacy](docs/privacy.html) · [Support](https://github.com/KyriakosGian/MetaFrasi/issues)
 
@@ -43,7 +43,7 @@ Screenshots show the actual extension using neutral sample text and mocked respo
 6. Choose your preferred target language, review the model, and choose **Save preferences**.
 7. Reload webpages that were open before installation. Select a passage to see the Translate button.
 
-Chrome Web Store submission is planned after testing. No store listing is available yet.
+Chrome Web Store submission is pending. No store listing is available yet.
 
 Drag the result title bar to move the window, or its bottom-right corner to resize it. You can also focus either control with Tab and use the arrow keys, with Shift for smaller steps. The chosen size lasts until the page reloads. New selections open beside the selected text, and the window stays within the viewport.
 
@@ -63,7 +63,7 @@ Quota applies to the Google project, so other apps using the same project can sh
 
 ## Scope and limitations
 
-- Selected text only, up to 12,000 characters. No full-page, image, subtitle or PDF translation in version 0.1.
+- Selected text only, up to 12,000 characters. No full-page, image, subtitle or PDF translation.
 - HTTP and HTTPS pages and accessible matching frames. Chrome-protected pages cannot run the content script.
 - Writing fields, including standard contenteditable editors, are excluded.
 - Source language is inferred by Gemini. Ambiguous isolated words may need a complete sentence.
@@ -92,7 +92,7 @@ node scripts/package.mjs
 node scripts/preview.mjs
 ```
 
-`dist/metafrasi-0.1.4.zip` is an allowlisted extension package. Tests, development scripts and local artifacts are excluded. A SHA-256 file accompanies it.
+`dist/metafrasi-1.0.0.zip` is an allowlisted extension package. Tests, development scripts and local artifacts are excluded. A SHA-256 file accompanies it.
 
 Browser integration tests use Playwright with its Chromium browser in a temporary profile, fake credentials and mocked Gemini responses. They never use your personal Chrome profile or a real API key. Set `METAFRASI_PLAYWRIGHT` to an absolute installed Playwright package directory when it is not locally installed, then run:
 
@@ -114,7 +114,7 @@ Set `METAFRASI_TEST_ARTIFACTS` to a temporary directory to keep generated screen
 
 ## Publishing
 
-Push the repository to `KyriakosGian/MetaFrasi`. In GitHub Settings → Pages, choose **GitHub Actions**. The included Pages workflow publishes `docs/`. CI checks the project and builds an extension ZIP on pushes and pull requests. Tagging `v0.1.4` publishes a GitHub Release with the ZIP and checksum. See [release checklist](store-assets/SUBMISSION.md) before submitting to the Chrome Web Store.
+Push the repository to `KyriakosGian/MetaFrasi`. In GitHub Settings → Pages, choose **GitHub Actions**. The included Pages workflow publishes `docs/`. CI checks the project and builds an extension ZIP on pushes and pull requests. Tagging `v1.0.0` publishes a GitHub Release with the ZIP and checksum. See [release checklist](store-assets/SUBMISSION.md) before submitting to the Chrome Web Store.
 
 ## Behind the name
 

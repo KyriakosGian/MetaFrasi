@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+
+- Promote the tested extension to its first stable release.
+- Update the website, documentation and Chrome Web Store submission kit for version 1.0.0.
+
 ## 0.1.4 - 2026-10-21
 
 - Keep the saved API key status visible after reopening Settings, distinguish paused translation and unsaved replacement keys, and provide an explicit Check saved key action.
